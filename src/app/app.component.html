@@ -1,0 +1,15 @@
+<h1>Todo List</h1>
+<app-todo-form (add)="addTodo($event)"></app-todo-form>
+
+<div class="sort-buttons">
+  <button [class.active]="activeSort === 'newest'" (click)="showNewest()">Mais recentes</button>
+  <button [class.active]="activeSort === 'oldest'" (click)="showOldest()">Mais antigos</button>
+</div>
+
+<app-todo-list 
+  [todos]="(todos | async) ?? []" 
+  [toggle]="toggleTodo.bind(this)" 
+  [delete]="deleteTodo.bind(this)">
+</app-todo-list>
+
+
