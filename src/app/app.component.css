@@ -1,0 +1,33 @@
+/* Container dos botões */
+.sort-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  justify-content: center; /* centraliza horizontalmente */
+}
+
+/* Estilo dos botões */
+.sort-buttons button {
+  background-color: #5b6ef6; /* azul principal */
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.1s;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Hover e efeito ao passar o mouse */
+.sort-buttons button:hover {
+  background-color: #4a5cd8;
+  transform: scale(1.05);
+}
+
+/* Botão ativo (opcional, para indicar filtro aplicado) */
+.sort-buttons button.active {
+  background-color: #3b4ab8;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
